@@ -1,0 +1,16 @@
+[
+  {
+    "prefix": "/time.json",
+    "service": "Time",
+    "rateLimitCount": 100,
+    "isAuthCheckNeeded": false,
+    "serviceUrl": "https://public-api.siyukatu.com"
+  },
+  {
+    "prefix": "/posts",
+    "service": "Posts",
+    "rateLimitCount": 100,
+    "isAuthCheckNeeded": false,
+    "serviceUrl": "https://jsonplaceholder.typicode.com"
+  }
+]
